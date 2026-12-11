@@ -1,2 +1,2 @@
 #!/bin/bash
-sbt clean scalafmtSbt scalafmt Test/scalafmt
+sbt clean scalafmtSbt scalafmt Test/scalafmt test

@@ -4,11 +4,6 @@ weight: 1
 description: Service Guide for the CTC Traders API
 ---
 
-# CTC Traders Service Guide
-
-Version 1.0 issued 18 November 2025
-***
-
 ## Service overview
 
 Common Transit Convention Traders API is a public API for 3rd Party Software Developers.
